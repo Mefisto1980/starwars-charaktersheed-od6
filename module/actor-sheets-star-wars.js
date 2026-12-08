@@ -9,6 +9,10 @@ import { OD6SActorSheet } from '../../../systems/od6s/module/actor/actor-sheet.j
  * @extends {OD6SActorSheet}
  */
 class ActorSheetStarWars extends OD6SActorSheet {
+  static DEFAULT_OPTIONS = {
+    template: 'modules/od6s-star-wars/templates/actor-sheet-tan.html'
+  }
+
   static PARTS = {
     ...OD6SActorSheet.PARTS,
     content: {
@@ -24,6 +28,10 @@ class ActorSheetStarWars extends OD6SActorSheet {
 }
 
 class ActorSheetStarW1e extends OD6SActorSheet {
+  static DEFAULT_OPTIONS = {
+    template: 'modules/od6s-star-wars/templates/actor-sheet-white.html'
+  }
+
   static PARTS = {
     ...OD6SActorSheet.PARTS,
     content: {

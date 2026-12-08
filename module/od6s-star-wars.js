@@ -13,17 +13,15 @@ Hooks.once('init', async function () {
     return
   }
 
-  const actorTypes = ['character', 'npc', 'creature', 'vehicle', 'starship', 'container']
   foundry.documents.collections.Actors.registerSheet('od6s', StarWarsSheets.ActorSheetStarWars, {
-    types: actorTypes,
     label: 'od6s-star-wars.ActorSheetStarWars',
     makeDefault: false
   })
   foundry.documents.collections.Actors.registerSheet('od6s', StarWarsSheets.ActorSheetStarW1e, {
-    types: actorTypes,
     label: 'od6s-star-wars.ActorSheetStarW1e',
     makeDefault: false
   })
+  console.log('Star Wars | Registered both OD6S V2 actor sheets')
 })
 
 Hooks.on('renderActorSheet', (app, html) => {

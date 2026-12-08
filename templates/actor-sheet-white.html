@@ -1,5 +1,4 @@
-<div class=background-image>
-    <form class="{{cssClass}} flexcol" autocomplete="off">
+<div class="background-image {{cssClass}} flexcol" autocomplete="off">
         {{!-- Sheet Header --}}
         <header class="sheet-header flex-group-left">
             <div>
@@ -12,9 +11,8 @@
                 </div>
                 {{> (getHeaderFormTemplate actor.type)}}
             </div>
-            <img class="profile-img" src="{{actor.img}}" data-edit="img" title="{{actor.name}}" height="200" width="200"
+            <img class="profile-img" src="{{actor.img}}" data-action="editImage" data-edit="img" title="{{actor.name}}" height="200" width="200"
                  alt="Actor Image"/>
         </header>
         {{> (getBodyTemplate actor.type)}}
-    </form>
 </div>
