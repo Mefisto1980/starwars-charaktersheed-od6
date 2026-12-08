@@ -2,7 +2,7 @@
   "id": "od6s-star-wars",
   "title": "Star Wars Sheets for OpenD6",
   "description": "Star Wars Sheets for OpenD6 in FoundryVTT!",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "authors": [
     {
       "name": "Christian Ovsenik"
@@ -19,7 +19,7 @@
         "id": "od6s",
         "type": "system",
         "compatibility": {
-            "minimum": "0.7.13",
+            "minimum": "0.3.0",
             "verified": "0.9.1"
         }
       }
