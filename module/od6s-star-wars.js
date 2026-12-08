@@ -1,6 +1,4 @@
-/* global Actors */
-
-import * as StarWarsSheets from './actor-sheets-star-wars.js'
+import { createStarWarsActorSheets } from './actor-sheets-star-wars.js'
 
 /* -------------------------------------------- */
 /*  Foundry VTT Initialization                  */
@@ -13,6 +11,16 @@ Hooks.once('init', async function () {
     return
   }
 
+  const OD6SActorSheet = foundry.documents.collections.Actors.registeredSheets
+    .find(sheetClass => sheetClass.name === 'OD6SActorSheet')
+  if (!OD6SActorSheet) {
+    const message = 'Could not find the OD6S V2 actor sheet class.'
+    console.error(`Star Wars | ${message}`)
+    ui.notifications?.error(message)
+    return
+  }
+
+  const StarWarsSheets = createStarWarsActorSheets(OD6SActorSheet)
   foundry.documents.collections.Actors.registerSheet('od6s', StarWarsSheets.ActorSheetStarWars, {
     label: 'od6s-star-wars.ActorSheetStarWars',
     makeDefault: false
