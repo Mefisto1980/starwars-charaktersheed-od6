@@ -2,7 +2,7 @@
   "name": "od6s-star-wars",
   "title": "Star Wars Sheets for OpenD6",
   "description": "Star Wars Sheets for OpenD6 in FoundryVTT!",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "authors": [
     {
       "name": "Christian Ovsenik"
@@ -38,8 +38,8 @@
 	  "path": "lang/en.json"
         }
 	],
-  "url": "https://github.com/algnc/od6s-star-wars",
-  "manifest": "https://raw.githubusercontent.com/algnc/od6s-star-wars/master/module.json",
-  "download": "https://github.com/algnc/od6s-star-wars/archive/refs/heads/master.zip",
+  "url": "https://github.com/Mefisto1980/starwars-charaktersheed-od6",
+  "manifest": "https://raw.githubusercontent.com/Mefisto1980/starwars-charaktersheed-od6/master/module.json",
+  "download": "https://codeload.github.com/Mefisto1980/starwars-charaktersheed-od6/zip/refs/heads/master",
   "license": ""
 }
