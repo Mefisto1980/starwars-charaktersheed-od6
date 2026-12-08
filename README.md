@@ -8,7 +8,7 @@ Open D6 2.0.0 or later enabled in the same world.
 
 Expands the [Open D6 System](https://gitlab.com/vtt2/opend6-space) for the [Foundry Virtual Tabletop](https://foundryvtt.com) to include Star WarsD6 - 2nd Edition Revised and Expanded character sheets. And now with 1st edition sheets! (@DarthBanjo)
 
-Manifest URL: https://raw.githubusercontent.com/Mefisto1980/starwars-charaktersheed-od6/3e2e36123df14783a44dfd9a726cd08fb3ce87ec/module.json
+Manifest URL: https://raw.githubusercontent.com/Mefisto1980/starwars-charaktersheed-od6/aa406e2d17d2718f6422aa5ade1a86b01982380e/module.json
 
 ##### Maintainers
 * Christian Ovsenik (@algnc) 
