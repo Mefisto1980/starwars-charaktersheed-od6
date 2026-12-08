@@ -39,7 +39,7 @@
         }
 	],
   "url": "https://github.com/Mefisto1980/starwars-charaktersheed-od6",
-  "manifest": "https://raw.githubusercontent.com/Mefisto1980/starwars-charaktersheed-od6/6dab704fd2aee16c0600ee9f89805d5889dd7e0a/module.json",
+  "manifest": "https://raw.githubusercontent.com/Mefisto1980/starwars-charaktersheed-od6/master/module.json",
   "download": "https://codeload.github.com/Mefisto1980/starwars-charaktersheed-od6/zip/refs/heads/master",
   "license": ""
 }
