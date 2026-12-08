@@ -4,3 +4,6 @@
 # Foundry locks
 *.lock
 
+# Distribution package
+*.zip
+
