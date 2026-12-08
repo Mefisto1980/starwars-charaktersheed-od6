@@ -9,16 +9,33 @@ import { OD6SActorSheet } from '../../../systems/od6s/module/actor/actor-sheet.j
  * @extends {OD6SActorSheet}
  */
 class ActorSheetStarWars extends OD6SActorSheet {
+  static PARTS = {
+    ...OD6SActorSheet.PARTS,
+    content: {
+      ...OD6SActorSheet.PARTS.content,
+      template: 'modules/od6s-star-wars/templates/actor-sheet-tan.html'
+    }
+  }
+
   /** @override */
   get template() {
-        return `modules/od6s-star-wars/templates/actor-sheet-tan.html`;
-    }
+    return 'modules/od6s-star-wars/templates/actor-sheet-tan.html'
+  }
 }
+
 class ActorSheetStarW1e extends OD6SActorSheet {
+  static PARTS = {
+    ...OD6SActorSheet.PARTS,
+    content: {
+      ...OD6SActorSheet.PARTS.content,
+      template: 'modules/od6s-star-wars/templates/actor-sheet-white.html'
+    }
+  }
+
   /** @override */
   get template() {
-        return `modules/od6s-star-wars/templates/actor-sheet-white.html`;
-    }
+    return 'modules/od6s-star-wars/templates/actor-sheet-white.html'
+  }
 }
 
 export {

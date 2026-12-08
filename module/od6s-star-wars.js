@@ -14,12 +14,12 @@ Hooks.once('init', async function () {
   }
 
   const actorTypes = ['character', 'npc', 'creature', 'vehicle', 'starship', 'container']
-  Actors.registerSheet('od6s', StarWarsSheets.ActorSheetStarWars, {
+  foundry.documents.collections.Actors.registerSheet('od6s', StarWarsSheets.ActorSheetStarWars, {
     types: actorTypes,
     label: 'od6s-star-wars.ActorSheetStarWars',
     makeDefault: false
   })
-  Actors.registerSheet('od6s', StarWarsSheets.ActorSheetStarW1e, {
+  foundry.documents.collections.Actors.registerSheet('od6s', StarWarsSheets.ActorSheetStarW1e, {
     types: actorTypes,
     label: 'od6s-star-wars.ActorSheetStarW1e',
     makeDefault: false
